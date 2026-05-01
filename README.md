@@ -69,11 +69,6 @@ MushroomClassificationComparison/
 │   ├── 02_Preprocessing_and_Outliers.ipynb  # Cleaning and encoding
 │   └── 03_Model_Training_Evaluation.ipynb   # Training, evaluation, and comparison
 │
-├── src/
-│   ├── data_utils.py      # Functions for loading and encoding data
-│   ├── evaluate.py        # Metrics calculation and formatting
-│   └── visualize.py       # Reusable plotting scripts
-│
 ├── reports/
 │   ├── final_report.md    # Comprehensive write-up of methodology and findings
 │   └── figures/           # Auto-generated plots (Confusion matrices, Trees, etc.)
