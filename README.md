@@ -1,43 +1,53 @@
-# 🍄 Mushroom Classifier — Model Comparison
+# Mushroom Classification: Model Comparison
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-latest-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Complete-10b981?style=flat-square)
-![Dataset](https://img.shields.io/badge/Dataset-Kaggle_Mushroom-orange?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-> A **Data Mining and Machine Learning pipeline** comparing Decision Tree, K-Nearest Neighbors (KNN), and Naive Bayes classifiers to predict whether a mushroom is edible or poisonous based on its physical characteristics.
-
----
-
-## 📌 Table of Contents
-
-1. [Project Overview](#-project-overview)
-2. [Data Processing & Methodology](#-data-processing--methodology)
-3. [Project Structure](#-project-structure)
-4. [Quick Start](#-quick-start)
-5. [Implementation Notes](#-implementation-notes)
-6. [Results](#-results)
-7. [Future Improvements](#-future-improvements)
+A data mining and machine learning pipeline comparing Decision Tree, K-Nearest Neighbors (KNN), and Naive Bayes classifiers to predict whether a mushroom is edible or poisonous based on physical characteristics.
 
 ---
 
-## 🧠 Project Overview
+## Table of Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Methodology](#methodology)
+- [Results](#results)
+- [License](#license)
+
+---
+
+## Overview
 
 This project implements and evaluates three distinct classification models to identify poisonous mushrooms from the classic Kaggle Mushroom dataset. 
 
 The goal is to deeply understand the end-to-end data mining lifecycle — from Exploratory Data Analysis (EDA) and data preprocessing to hyperparameter tuning and model performance comparison.
 
-### Highlights
+## Features
 
-- ✅ End-to-end ML pipeline: EDA → Preprocessing → Training → Evaluation
-- ✅ Multi-model comparison: Decision Tree, KNN, and Categorical Naive Bayes
-- ✅ Robust Data Preprocessing: Handling missing values, Label Encoding, and One-Hot Encoding
-- ✅ Data Leakage Prevention: DBSCAN outlier removal strictly isolated to the training set
-- ✅ Comprehensive evaluation: Accuracy, Precision, Recall, F1-Score, Confusion Matrices
+- End-to-end ML pipeline: EDA → Preprocessing → Training → Evaluation
+- Multi-model comparison: Decision Tree, KNN, and Categorical Naive Bayes
+- Robust preprocessing: missing value handling, Label Encoding, and One-Hot Encoding
+- Data leakage prevention: DBSCAN outlier removal isolated to training set
+- Comprehensive evaluation: Accuracy, Precision, Recall, F1-Score, Confusion Matrices
+
+## Tech Stack
+
+- **Python 3.8+**
+- **scikit-learn** - Machine learning algorithms and utilities
+- **pandas** - Data manipulation and analysis
+- **numpy** - Numerical computing
+- **matplotlib / seaborn** - Data visualization
+- **Jupyter Notebook** - Interactive development
 
 ---
 
-## 📐 Data Processing & Methodology
+## Data Processing & Methodology
 
 ### 1. Handling Missing Data
 
@@ -55,7 +65,7 @@ To ensure strict evaluation integrity, a standard 80/20 Train-Test split is perf
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 MushroomClassificationComparison/
@@ -79,41 +89,41 @@ MushroomClassificationComparison/
 
 ---
 
-## 🚀 Quick Start
+## Getting Started
 
 ### Prerequisites
 
-- Python `3.8` or higher
-- `pip` package manager
+- Python 3.8 or higher
+- pip package manager
 
-### 1. Clone the Repository
+### Installation
 
-```bash
-git clone https://github.com/yourusername/MushroomClassificationComparison.git
-cd MushroomClassificationComparison
-```
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/MushroomClassificationComparison.git
+   cd MushroomClassificationComparison
+   ```
 
-### 2. Install Dependencies
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-```bash
-pip install -r requirements.txt
-```
+3. Add the dataset:
+   - Download the Mushroom dataset from Kaggle
+   - Place the `mushrooms.csv` file into the `data/raw/` directory
 
-### 3. Add the Dataset
-
-- Download the Mushroom dataset from Kaggle.
-- Place the `mushrooms.csv` file into the `data/raw/` directory.
-
-### 4. Run the Pipeline
+### Running the Pipeline
 
 Open Jupyter Notebook or Jupyter Lab and run the notebooks in the `notebooks/` directory sequentially:
-1. Run `01_EDA_and_Visualization.ipynb` to explore the raw data.
-2. Run `02_Preprocessing_and_Outliers.ipynb` to clean the data and generate encoded CSVs.
-3. Run `03_Model_Training_Evaluation.ipynb` to train the models and generate evaluation metrics.
+
+1. `01_EDA_and_Visualization.ipynb` - Exploratory data analysis
+2. `02_Preprocessing_and_Outliers.ipynb` - Data cleaning and encoding
+3. `03_Model_Training_Evaluation.ipynb` - Model training and evaluation
 
 ---
 
-## 🔧 Implementation Notes
+## Implementation Notes
 
 ### Hyperparameter Tuning
 
@@ -125,7 +135,7 @@ The Naive Bayes model is implemented using `sklearn.naive_bayes.CategoricalNB`. 
 
 ---
 
-## 📊 Results
+## Results
 
 ### Performance Metrics
 
@@ -144,7 +154,7 @@ The Naive Bayes model is implemented using `sklearn.naive_bayes.CategoricalNB`. 
 
 ---
 
-## 🔭 Possible Improvements
+## Possible Improvements
 
 | Idea | Description |
 |---|---|
